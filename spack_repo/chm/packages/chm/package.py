@@ -83,6 +83,7 @@ class Chm(CMakePackage):
     depends_on("eigen")
 
     depends_on("meteoio")
+    depends_on("meteoio@2.11.0", when="@develop")
     depends_on("meteoio@2.8.0", when="@:1.5")
 
 
