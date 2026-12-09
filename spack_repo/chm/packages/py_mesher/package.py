@@ -53,11 +53,13 @@ class PyMesher(PythonPackage):
     depends_on("py-mpi4py")
     depends_on("py-natsort")
     depends_on("py-scipy")
-
+    depends_on("py-shapely", when="@2.1.13:")
 
     # cmake build
     depends_on("cgal@:5 +header_only", when="@:2.1.8")
-    depends_on("cgal@6: +gmp")
+    depends_on("cgal@5:")
+    requires("^cgal~gmp", when="^cgal@6:")
+    
     depends_on("metis")
     depends_on("boost@1.71.0: +program_options+filesystem")
     depends_on("gdal@3.5: +python")
