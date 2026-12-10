@@ -1,0 +1,24 @@
+diff --git a/meteoio/FileUtils.cc b/meteoio/FileUtils.cc
+index d56750aa..1bfa7e48 100644
+--- a/meteoio/FileUtils.cc
++++ b/meteoio/FileUtils.cc
+@@ -21,6 +21,7 @@
+ #include <iostream>
+ #include <iomanip>
+ #include <cstdio>
+ #include <fstream>
++#include <ctime>
+ #include <sys/stat.h>
+
+diff --git a/meteoio/dataClasses/MeteoData.cc b/meteoio/dataClasses/MeteoData.cc
+index 751410b4..ec36faad 100644
+--- a/meteoio/dataClasses/MeteoData.cc
++++ b/meteoio/dataClasses/MeteoData.cc
+@@ -25,6 +25,7 @@
+ #include <iomanip>
+ #include <sstream>
+ #include <algorithm> //for set_difference
++#include <iterator>
+ 
+ #include <regex>
+ 

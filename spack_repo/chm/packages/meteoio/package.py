@@ -26,6 +26,8 @@ class Meteoio(CMakePackage):
 
     depends_on("cmake", type="build")
 
+    patch("llvm-23-transitive-includes-2.11.patch", when="@2.11.0 %llvm@23:")
+
     def cmake_args(self):
         cmake_args = []
         cmake_args.append("-Dshared:BOOL=True")
